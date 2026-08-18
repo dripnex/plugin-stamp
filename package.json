@@ -1,0 +1,12 @@
+{
+  "name": "dripnex-plugin-stamp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dripnex community plugin — insert date or timestamp at the cursor",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.js dist/index.js",
+    "pack": "dripnex-plugin pack ."
+  }
+}

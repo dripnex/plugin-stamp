@@ -1,0 +1,7 @@
+{
+  "id": "stamp",
+  "name": "Stamp",
+  "version": "0.1.0",
+  "description": "Insert the current date or timestamp at the cursor.",
+  "main": "dist/index.js"
+}
